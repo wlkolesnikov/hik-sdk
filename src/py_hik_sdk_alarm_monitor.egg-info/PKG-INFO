@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: py-hik-sdk-alarm-monitor
+Version: 0.1.0
+Summary: Hikvision alarm reception bindings and monitor primitives
+Requires-Python: >=3.10
+Requires-Dist: paho-mqtt<3,>=2.1.0

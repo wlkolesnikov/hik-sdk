@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "py-hik-sdk-alarm-monitor"
+version = "0.1.0"
+description = "Hikvision alarm reception bindings and monitor primitives"
+requires-python = ">=3.10"
+dependencies = [
+    "paho-mqtt>=2.1.0,<3",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
